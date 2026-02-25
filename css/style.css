@@ -132,7 +132,7 @@ main {
 }
 .login-info button{
   display: flex;
-  d
+  flex-direction: row;
   border-radius: var(--border-radius);
   border: 1px solid var(--gray);
   /*margin: 7px 0px;*/
