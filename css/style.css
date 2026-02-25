@@ -145,7 +145,7 @@ main {
 
 }
 .login-info a {
-  
+  color: var(--font-main);
   margin-block: 0px;
 }
 .login-info a{
