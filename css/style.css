@@ -487,18 +487,6 @@ h2 {
   box-shadow: var(--shadow-input);
 }
 
-/* Scrollbar styling */
-.logo-menu::-webkit-scrollbar {
-  width: 8px;
-}
-.logo-menu::-webkit-scrollbar-track {
-  background: transparent;
-}
-.logo-menu::-webkit-scrollbar-thumb {
-  background-color: #ccc;
-  border-radius: 10px;
-}
-
 /* 4. Show the menu when wrapper has focus */
 .logo-dropdown .logo-menu {
   display: none; /* Hidden by default */
@@ -784,18 +772,6 @@ a {
   max-height: 350px; /* Allow scrolling */
   overflow-y: scroll;
   border: 1px solid #eaeaea;
-}
-
-/* Scrollbar styling for search menu */
-.search-menu::-webkit-scrollbar {
-  width: 8px;
-}
-.search-menu::-webkit-scrollbar-track {
-  background: transparent;
-}
-.search-menu::-webkit-scrollbar-thumb {
-  background-color: #ccc;
-  border-radius: 10px;
 }
 
 /* Show/Hide Logic */
