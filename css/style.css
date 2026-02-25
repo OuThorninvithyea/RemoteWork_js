@@ -155,7 +155,9 @@ main {
   padding: 8px;
 }
 
-.email-login{}
+.email-login{
+  
+}
 
 .line-break {
   display: flex;
