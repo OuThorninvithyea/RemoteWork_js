@@ -139,6 +139,7 @@ main {
 }
 .login-info hr {
   display: flex;
+  
   border: none;
   border-top: 1px solid #eaeaea;
   margin: 0;
