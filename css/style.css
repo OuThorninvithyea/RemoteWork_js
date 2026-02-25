@@ -103,7 +103,40 @@ main {
   align-items: center;
   align-self: center;
   justify-content: center;
-  min-height: 70vh;
+  min-height: 140vh;
+}
+
+.login-info h2{
+  
+}
+.login-info input,button{
+  border-radius: var(--border-radius);
+  padding: 7px;
+}
+.login-info button{}
+.login-info hr {
+
+}
+.login-info p {}
+.login-info a{
+}
+
+.login-info{
+  background-color: var(--white);
+  border: 1px solid var(--bg-color);
+  border-radius: var(--border-radius);
+  width: 450px;
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  flex-direction: column;
+  padding: 20px;
+}
+.login-container {
+  /*height: 355px;*/
+  padding: 28px;
 }
 
 .main-bar {
