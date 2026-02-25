@@ -146,6 +146,7 @@ main {
 }
 .login-info p {
   display: flex;
+  
   margin-block: 0px;
 }
 .login-info a{
