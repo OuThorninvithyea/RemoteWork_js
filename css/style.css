@@ -125,7 +125,9 @@ main {
   /*margin: 7px 0px;*/
   padding: 7px;
 }
-.login-info button{}
+.login-info button{
+  
+}
 .login-info hr {
   border: none;
   border-top: 1px solid #eaeaea;
