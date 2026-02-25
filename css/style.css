@@ -145,7 +145,7 @@ main {
 .line-break span {
   display: flex;
   justify-self: start;
-  vertical-align: top;
+
 }
 
 .login-info hr {
