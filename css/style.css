@@ -143,7 +143,6 @@ main {
   flex-direction: row;
 }
 .line-break span {
-
   justify-content: flex-start;
 }
 
