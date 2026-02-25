@@ -95,7 +95,7 @@ main {
   width: 100%;
   height: auto;
   object-fit: cover;
-  position: a;
+  position: absolute;
 }
 
 .main-container-login {
