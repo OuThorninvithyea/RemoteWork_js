@@ -95,7 +95,7 @@ main {
 .background-img-login img {
   width: 100%;
   height: auto;
- object-fit: scal;
+ object-fit: scale;
 }
 
 .main-container-login {
