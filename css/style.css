@@ -145,7 +145,6 @@ main {
 .line-break span {
   display: flex;
   justify-self: start;
-
 }
 
 .login-info hr {
