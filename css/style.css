@@ -160,7 +160,7 @@ main {
 
 .login-info img{
   display: inline-block;
-  al
+  align-self: center;
   width: 22px;
   height: auto;
 }
