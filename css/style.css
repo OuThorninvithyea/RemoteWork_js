@@ -144,7 +144,7 @@ main {
 }
 .line-break span {
   display: flex;
-  justify-self: s;
+  justify-self: start;
   vertical-align: top;
 }
 
