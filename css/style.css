@@ -107,7 +107,7 @@ main {
 }
 
 .login-info h2{
-  text-wrap: a;
+  text-wrap: auto;
   display: block;
   text-align: center;
   justify-content: center;
