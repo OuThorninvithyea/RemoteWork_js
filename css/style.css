@@ -119,6 +119,7 @@ main {
 
 .login-info input,button{
   border-radius: var(--border-radius);
+  
   padding: 7px;
 }
 .login-info button{}
