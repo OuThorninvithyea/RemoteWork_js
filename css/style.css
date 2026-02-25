@@ -1456,8 +1456,9 @@ label.clickable-area {
 }
 
 
-.verified-job-card.job-card ~ .revert-color-applyNow:hover{
+.job-card.verified:hover .btn-primary {
   background-color: var(--white);
+  color: var(--primary-color);
 }
 
 
