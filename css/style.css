@@ -159,7 +159,7 @@ main {
 }
 
 .login-info img{
-  display: flex;
+  display: flex
   width: 22px;
   height: auto;
 }
