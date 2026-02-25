@@ -108,7 +108,7 @@ main {
 }
 
 .login-info h2 {
-  
+  color: var(--font-main);
   font-size: 24px;
   max-width: 400px;
   text-align: center;
