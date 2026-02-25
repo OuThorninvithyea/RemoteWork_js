@@ -1,17 +1,5 @@
 /* Login Page Specific Styles */
 
-.nav-links-login-page {
-  gap: 10px;
-  display: flex;
-  flex-direction: row;
-  justify-content: flex-end;
-}
-
-.header-logo-clickedInfo {
-  display: flex;
-  justify-content: space-between;
-}
-
 .background-img-login {
   position: absolute;
   top: 0;
