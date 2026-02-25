@@ -131,7 +131,7 @@ main {
   border-radius: var(--border-radius);
   border: 1px solid var(--gray);
   /*margin: 7px 0px;*/
-  padding: px;
+  padding: 8px;
 }
 .login-info hr {
   border: none;
