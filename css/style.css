@@ -130,7 +130,7 @@ main {
 
 }
 .login-info p {
-  ma
+  margin-block: 0;
 }
 .login-info a{
 }
