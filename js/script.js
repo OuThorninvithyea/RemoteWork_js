@@ -9,32 +9,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // --- Job Card Collapsible Logic ---
-  // (Removed JS toggle logic as it's now handled by CSS :checked pseudo-class on .collapsible-input)
-
-  // --- Dropdown Logic (Search, Location, Salary, etc.) ---
-  // const dropdownWrappers = document.querySelectorAll(".search-wrapper");
-  //
-  // dropdownWrappers.forEach((wrapper) => {
-  //   const input = wrapper.querySelector(".nav-search");
-  //
-  //   if (input) {
-  //     // Toggle dropdown on input click
-  //     input.addEventListener("click", (e) => {
-  //       e.stopPropagation(); // Prevent closing immediately
-  //
-  //       // Close other open dropdowns first (Accordion behavior)
-  //       dropdownWrappers.forEach((otherWrapper) => {
-  //         if (otherWrapper !== wrapper) {
-  //           otherWrapper.classList.remove("active");
-  //         }
-  //       });
-  //
-  //       wrapper.classList.toggle("active");
-  //     });
-  //   }
-  // });
-
   // --- Global Click Listener (Close on Click Outside) ---
   document.addEventListener("click", (e) => {
     // Close Search Dropdowns

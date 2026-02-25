@@ -1,4 +1,12 @@
 /* Login Page Specific Styles */
+.header {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  margin: 0px;
+  justify-content: space-between;
+}
+
 
 .background-img-login {
   position: absolute;
@@ -44,9 +52,23 @@
   font-weight: 800;
   color: var(--text-main);
 }
+.login-info p {
+  font-weight: normal;
+  display: flex;
+  justify-content: center;
+  gap:5px;
+}
+
+#term-services {
+  font-weight: normal;
+}
+
+.login-info span{
+  color: var(--text-main);
+}
 
 .login-info h2 a {
-  color: var(--primary-color);
+  color: var(--text-main);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -59,7 +81,7 @@
 
 .login-info input {
   width: 100%;
-  padding: 12px 15px;
+  padding: 7px;
   border-radius: var(--border-radius);
   border: 1px solid #ddd;
   font-size: 16px;
@@ -82,6 +104,7 @@
 
 .btn-primary.google-login-button h3 {
   color: var(--text-main);
+
 }
 
 .login-info img {
@@ -100,7 +123,9 @@
 }
 
 
+
 .btn-primary.google-login-button {
+
   color: var(--text-main);
   background-color: var(--white);
   border: 1px solid #ddd;
@@ -109,22 +134,38 @@
   justify-content: center;
   gap: 10px;
   width: 100%;
+  padding: 8px;
+  border-radius: var(--border-radius);
+}
+.btn-primary.google-login-button:hover h3 {
+  color: var(--white); /* Or whatever color you want */
 }
 
+
 .btn-primary.google-login-button:hover {
-  background-color: #f7f7f7;
-  color: var(--text-main);
-  border-color: #ccc;
+  cursor: pointer;
+  background-color: var(--text-main);
+  border-color: var(--text-main);
 }
 
 .btn-primary.email-login-button {
+  padding: 8px;
+  border-radius: var(--border-radius);
   width: 100%;
 }
 
 .btn-primary.email-login-button:hover {
+  cursor: pointer;
   background-color: var(--white);
   color: var(--primary-color);
   border: 2px solid var(--primary-color);
+}
+
+.login-info p {
+  margin: 0px;
+}
+.term-con-login p {
+  font-size: 11px;
 }
 
 .login-info {
@@ -140,6 +181,8 @@
   flex-direction: column;
   padding: 28px;
   box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  font-weight: bold;
+
 }
 
 .login-container {
@@ -150,7 +193,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 20px 0;
+  /*margin: 20px 0;*/
   width: 100%;
 }
 
