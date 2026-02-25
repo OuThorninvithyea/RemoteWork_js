@@ -142,7 +142,7 @@ main {
   display: flex;
   flex-direction: row;
 }
-.line-break hr span {
+.line-break hrspan {
   display: block;
   vertical-align: top;
 }
