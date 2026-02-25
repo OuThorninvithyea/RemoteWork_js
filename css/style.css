@@ -139,7 +139,7 @@ main {
   background-color: var(--white);
   border: 1px solid var(--bg-color);
   border-radius: var(--border-radius);
- 
+  
   display: flex;
   justify-content: center;
   text-align: center;
