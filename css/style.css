@@ -261,6 +261,57 @@ h2 {
   color: var(--white);
 }
 
+.health {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 12px;
+  margin: 0;
+  z-index: 10;
+  min-width: 8em;
+  border: 2px solid #5656c2;
+  background-color: #5656c2;
+  color: #fff;
+  padding: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.health:hover {
+  background: #fff;
+  color: #5bc6c6;
+  border-color: #5bc6c6;
+}
+
+#post-button {
+  width: auto;
+  min-width: 115.63px;
+  height: 39px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#login-button {
+  width: auto;
+  min-width: 67.05px;
+  height: 39px;
+  border: 2px solid #000;
+  background-color: var(--white);
+  color: #000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+#login-button:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+
 /* Job Listings */
 .job-listings {
   padding: 40px 0;
