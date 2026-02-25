@@ -107,7 +107,7 @@ main {
 }
 
 .login-info h2{
-  font-size: var(--font);
+  font-size: var(--f);
   
 }
 .login-info input,button{
