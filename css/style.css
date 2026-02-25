@@ -83,7 +83,7 @@ main {
 
 .background-img-login {
   position: absolute;
-  top: 0;
+  /*top: 0;*/
   /*left: 0;*/
   /*width: 1  00%;*/
   z-index: -1;
