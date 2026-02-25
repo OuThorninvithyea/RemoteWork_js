@@ -118,7 +118,7 @@ main {
 }
 .login-info h3{
   justify-content: center;
-  
+  align-items: center;
 }
 
 .login-info input{
