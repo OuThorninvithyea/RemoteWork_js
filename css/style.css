@@ -782,7 +782,7 @@ a {
   display: flex;
   flex-direction: column;
   max-height: 350px; /* Allow scrolling */
-  overflow-y: hi;
+  overflow-y: hidd;
   border: 1px solid #eaeaea;
 }
 
