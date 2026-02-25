@@ -122,7 +122,7 @@ main {
   height: 33px;
   border-radius: var(--border-radius);
   border: 1px solid var(--gray);
-  margin: 7px 0px;
+  /*margin: 7px 0px;*/
   padding: 7px;
 }
 .login-info button{}
