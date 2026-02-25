@@ -142,9 +142,9 @@ main {
   padding: 8px;
 }
 
-.google-btn-style {
-  color: var(--font-main);
-}
+/*.google-btn-style {*/
+/*  color: var(--font-main);*/
+/*}*/
 
 .line-break {
   display: flex;
