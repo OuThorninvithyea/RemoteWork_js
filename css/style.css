@@ -145,7 +145,7 @@ main {
 
 .login-info hr {
   align-items: center;
-  
+  vertical-align: t;
   border: none;
   border-top: 1px solid #eaeaea;
   margin: 0;
