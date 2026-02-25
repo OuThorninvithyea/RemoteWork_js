@@ -26,13 +26,20 @@
   object-fit: cover;
 }
 
+.main-login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
 .main-container-login {
   display: flex;
   flex-direction: column;
   align-items: center;
-  align-self: center;
   justify-content: center;
-  min-height: 70vh;
+  min-height: 80vh;
+  width: 100%;
 }
 
 .login-info h2 {
@@ -42,7 +49,63 @@
   margin: 0 auto 20px auto;
   line-height: 1.4;
   font-weight: 800;
+  color: var(--text-main);
 }
+
+.login-info h2 a {
+  color: var(--primary-color);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.login-info h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.login-info input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: var(--border-radius);
+  border: 1px solid #ddd;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 5px;
+}
+
+.login-info input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(0, 114, 177, 0.1);
+}
+
+.btn-primary.email-login-button h3 {
+  color: var(--white);
+}
+
+.btn-primary.email-login-button:hover h3 {
+  color: var(--primary-color);
+}
+
+.btn-primary.google-login-button h3 {
+  color: var(--text-main);
+}
+
+.login-info img {
+  width: 20px;
+  height: 20px;
+}
+
+.highlight-text {
+  color: var(--primary-color);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.text-underline {
+  text-decoration: underline;
+}
+
 
 .btn-primary.google-login-button {
   color: var(--text-main);
