@@ -143,7 +143,7 @@ main {
   flex-direction: row;
 }
 .line-break span {
-  display: block;
+  display: block
   justify-self: first;
   vertical-align: top;
 }
