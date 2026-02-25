@@ -692,7 +692,7 @@ a {
   height: 39px;
 }
 
-#login-button {
+login-button {
   width: auto;
   min-width: 67.05px;
   height: 39px;
@@ -705,7 +705,7 @@ a {
   padding: 8px;
 }
 
-#login-button:hover {
+login-button:hover {
   background-color: #000;
   color: #fff;
 }
