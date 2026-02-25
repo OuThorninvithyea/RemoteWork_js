@@ -70,10 +70,6 @@ main {
   justify-content: center;
 }
 
-/*.content-bar-container {*/
-/*  display: flex;*/
-/*  justify-content: space-between;*/
-/*}*/
 
 .bar-container {
   /*position: relative;*/
@@ -90,6 +86,7 @@ main {
   align-items: center;
   cursor: pointer;
   align-self: center;
+
   justify-content: center;
 }
 
@@ -1551,3 +1548,36 @@ label.clickable-area {
   font-weight: 800;
   border-radius: 4px;
 }
+
+/* ============================================================
+   RESPONSIVE DESIGN BREAKPOINTS (Practice Area)
+   ============================================================ */
+
+/* 1. TABLET BREAKPOINT (Max-width: 992px)
+   ------------------------------------------------------------
+   Use this for iPads and small laptops.
+*/
+@media (max-width: 992px) {
+  /* Add your tablet styles here! Example:
+  .container {
+    padding: 0 15px;
+  }
+  */
+}
+
+/* 2. MOBILE BREAKPOINT (Max-width: 600px)
+   ------------------------------------------------------------
+   Use this for iPhones and other mobile devices.
+*/
+@media (max-width: 600px) {
+  /* Add your mobile styles here! Example:
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  */
+}
+
