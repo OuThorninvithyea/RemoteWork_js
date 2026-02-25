@@ -62,6 +62,40 @@ main {
   flex-direction: column;
 }
 
+.logo-dropDown-login-page{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+
+.nav-links-login-page {
+  gap: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.header-logo-clickedInfo {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.background-img-login {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: -1;
+}
+
+.background-img-login img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
 .main-bar {
   width: 100%;
   display: flex;
