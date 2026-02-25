@@ -142,7 +142,7 @@ main {
   text-align: center;
   gap: 10px;
   flex-direction: column;
- 
+  padding: 28px;
 }
 .login-container {
   /*height: 355px;*/
