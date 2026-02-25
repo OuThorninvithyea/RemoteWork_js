@@ -131,7 +131,7 @@ main {
   padding: 7px;
 }
 .login-info button{
-  dis
+  display: flex;
   border-radius: var(--border-radius);
   border: 1px solid var(--gray);
   /*margin: 7px 0px;*/
