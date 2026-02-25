@@ -139,7 +139,8 @@ main {
 }
 
 .line-break {
-  
+  display: flex;
+  flex-direction: row;
 }
 
 .login-info hr {
