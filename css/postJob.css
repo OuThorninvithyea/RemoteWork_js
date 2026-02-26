@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+/* Typography */
+.post-job-container h1,
+.post-job-container h2 {
+  font-size: 32px;
+  font-family: var(--font-main);
+  color: var(--text-main);
+  margin-top: 0;
+}
+
+/* 
+  Components: Input
+  Uses JSON properties: background, text, border-radius (6px), shadow
+*/
+.post-job-input {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  border-radius: 6px;
+  box-shadow: var(--shadow-input);
+  border: none;
+  font-family: var(--font-main);
+  font-size: 16px;
+  padding: 12px 16px;
+  width: 100%;
+}
+.header {
+  padding: 20px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--gray);
+}
+.ok-logo {
+  font-family: sans-serif;
+  display: inline-block;
+  line-height: 1.25;
+  padding-top: 5px;
+  padding-left: 5px;
+  font-size: 0.85em;
+  border-left: 4px solid;
+  font-weight: 800;
+  justify-content: center;
+
+}
+h1 {
+  color: var(--text-main);
+}
+
+.header-title h1 {
+  font-weight:650;
+}
+
+.remote-logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+
+.remote-logo h1 {
+  color: var(--text-main);
+  margin: 0px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-direction: row;
+}
+
+.remote-logo a{
+  text-decoration:none;
+  align-self: flex-start;
+  cursor: pointer;
+  color: var(--text-main);
+  font-family: Pacifico, serif;
+  line-height: 1.15;
+  font-weight: normal;
+  font-size: 43px;
+  margin-bottom: 15px;
+}
+
+.post-job-input:focus {
+  outline: none;
+  box-shadow: var(--shadow-input), 0 0 0 2px var(--primary-color);
+}
+
+/* 
+  Components: Primary Button (e.g. "Buy a bundle →")
+  Uses JSON properties: background (primary), text (white), border-radius (12px), shadow
+*/
+.btn-post-primary {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: 1px solid var(--primary-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow-button);
+  padding: 12px 24px;
+  font-family: var(--font-main);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-post-primary:hover {
+  opacity: 0.9;
+}
+
+/* 
+  Components: Secondary Button (e.g. "Sign up")
+  Uses JSON properties: background (accent), text (primary), border-radius (12px), shadow (none)
+*/
+.btn-post-secondary {
+  /* Note: Reusing your --ad-banner variable as it perfectly matches the #5BC6C6 accent color! */
+  background-color: var(--ad-banner); 
+  color: var(--primary-color);
+  border: 1px solid var(--ad-banner);
+  border-radius: 12px;
+  box-shadow: none;
+  padding: 12px 24px;
+  font-family: var(--font-main);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-post-secondary:hover {
+  opacity: 0.9;
+}

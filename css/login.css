@@ -90,7 +90,7 @@
 }
 
 .login-info input:focus {
-  border-color: var(--primary-color);
+  border: 4px solid var(--search-focus);
   box-shadow: 0 0 0 2px rgba(0, 114, 177, 0.1);
 }
 
@@ -173,7 +173,7 @@
   border: 1px solid var(--bg-color);
   border-radius: var(--border-radius);
   width: 450px;
-  height: auto;
+  height: 355px;
   display: flex;
   justify-content: center;
   text-align: center;

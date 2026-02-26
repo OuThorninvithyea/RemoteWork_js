@@ -10,6 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // --- Global Click Listener (Close on Click Outside) ---
+  const dropdownWrappers = document.querySelectorAll('.search-wrapper');
   document.addEventListener("click", (e) => {
     // Close Search Dropdowns
     dropdownWrappers.forEach((wrapper) => {
@@ -17,6 +18,6 @@ document.addEventListener("DOMContentLoaded", () => {
         wrapper.classList.remove("active");
       }
     });
-    // Removed Logo Dropdown JS because it now uses CSS :focus-within
+
   });
 });

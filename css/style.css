@@ -599,7 +599,6 @@ a {
 }
 
 .nav-search:focus {
-  border-color: rgb(255 71 66 / 50%);
   border: 4px solid var(--search-focus);
 }
 
@@ -789,6 +788,7 @@ a {
   align-items: center;
 }
 .category-button:hover {
+  opacity: 1;
   background-color: var(--hover-gray);
   color: #000;
   border-color: #ccc;
@@ -1093,14 +1093,8 @@ a {
   text-wrap: wrap;
   margin-bottom: 10px;
 }
-/*.verified.collapsible-input:checked ~ .collapsible-text .job-details-text.collapsible-paragraph.apply-job-card {*/
-/*  display: flex;*/
-/*  align-items: center;*/
-/*  align-self: stretch;*/
-/*  justify-content: center;*/
-/*  background-color: #36e67f;*/
-/*  flex-direction: column;*/
-/*}*/
+
+
 .card-details-label .revert-pin-color img {
   filter: inset(100%);
 }
@@ -1110,10 +1104,19 @@ a {
   width: 100%;
   display: flex;
 }
+.ad-text.text-underline.report {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.text-underline.link {
+  font-weight: bold;
+  color: var(--text-main);
+}
 
 .apply-job-card {
   display: flex;
-  /*gap: 15px;*/
+  gap: 5px;
   justify-content: center;
   align-items: center;
   text-align: center;
@@ -1453,7 +1456,7 @@ label.clickable-area {
 }
 
 
-.job-card.verified:hover .btn-primary {
+.job-card.verified:hover .job-card-main .btn-primary {
   background-color: var(--white);
   color: var(--primary-color);
 }
