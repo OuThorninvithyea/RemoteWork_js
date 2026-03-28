@@ -1,0 +1,329 @@
+[
+  {
+    "type": "ad",
+    "logo": "images/safetywing.png",
+    "title": "Nomado Insurance by SafetyWing",
+    "company": "Remote OK • Full-time • $120k - $160k",
+    "badges": [],
+    "middleBadges": [],
+    "extraBadges": [],
+    "time": null,
+    "applyLink": "#",
+    "applyLabel": "Sign up today"
+  },
+  {
+    "badgeClass": "title-verified",
+    "type": "verified collapsible-card",
+    "logo": "images/ecompany.jpg.png",
+    "title": "Junior Crypto Analyst & Trader",
+    "company": "ELEMENTAL TERRA",
+    "isNew": false,
+    "locationBadge": "🌏 Worldwide",
+    "salaryBadge": "💰 $50k - $70k",
+    "typeBadge": "⏰ Part time",
+    "middleBadges": [
+      "other",
+      "Crypto",
+      "Finance"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi",
+      "Edu",
+      "Bitcoin",
+      "Ethereum",
+      "Legal"
+    ],
+    "time": null,
+    "isPinned": true,
+    "applyLink": "#",
+    "applyLabel": "Apply now",
+    "detail": {
+      "hiringLabel": "ELEMENTAL TERRA is hiring a",
+      "roleTitle": "Remote Crypto Trader",
+      "paragraphs": [
+        "Elemental Terra is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how crypto markets operate in practice and develop professional skills in a real market environment.",
+        "We are opening a Crypto Trader position for candidates who are at the beginning of their professional journey and are interested in trading, market analysis, and data-driven decision-making. This role involves independent trading activity with structured training and ongoing support from experienced professionals. No prior professional experience is required - full training is provided."
+      ],
+      "responsibilities": [
+        "Execute trades on digital asset markets using company strategies and guidelines.",
+        "Monitor price movements, liquidity, and market conditions in real time.",
+        "Analyze charts, indicators, and market signals to support trading decisions.",
+        "Manage positions and assess potential risks.",
+        "Review crypto news and its impact on market behavior.",
+        "Work with professional trading platforms and analytical tools.",
+        "Track and report personal trading performance.",
+        "Continuously improve trading skills and market understanding."
+      ],
+      "offers": [
+        "Opportunity to join an early-stage international company.",
+        "Fully remote work - no location restrictions.",
+        "Flexible workload and schedule.",
+        "Structured onboarding and full training provided at the company's expense.",
+        "Work on official, professional trading platforms.",
+        "Step-by-step development with increasing responsibility.",
+        "Continuous support from experienced market specialists.",
+        "Compensation based on your trading performance and results."
+      ],
+      "interviewProcess": [
+        "A scheduled phone call with our representative - we will contact you directly, so please be available to answer.",
+        "Detailed interview with an HR manager.",
+        "Practical training session with one of our trading specialists."
+      ],
+      "interviewNotice": "Please mention the word PRODUCTIVELY when applying to show you read the job post completely (#RNDkuMTU2LjQxLjIyMg==). This is a feature to avoid fake spam applicants. Companies can search these words to find applicants that read this and instantly see they're human.",
+      "salary": "$50,000 — $70,000/year",
+      "applyQuestion": "How do you apply?",
+      "applyFormUrl": "https://elementalterra.com/work/remote2",
+      "applyFormLabel": "Apply for this job",
+      "text": "ELEMENTAL TERRA",
+      "benefits": [
+        "⏰ Async",
+        "🏖 Paid time off",
+        "📆 4 day workweek",
+        "📚 Learning budget",
+        "🥧 Pay in crypto"
+      ],
+      "companyName": "ELEMENTALTERRA",
+      "companyWebsite": "https://elementalterra.com",
+      "companyLogo": "./images/ecompany.jpg.png",
+      "qrCode": "images/qrcode.png",
+      "qrLink": "rok.co/ks",
+      "applyUrl": "elementalterra.com"
+    }
+  },
+  {
+    "badgeClass": "title-verified",
+    "type": "verified",
+    "logo": "images/gp_logo.png",
+    "title": "Senior Amazon Brand Manager 🎈",
+    "company": "GNO Partners",
+    "isNew": true,
+    "locationBadge": "🌏 Worldwide",
+    "salaryBadge": "💰 $90k - $140k",
+    "typeBadge": null,
+    "middleBadges": [
+      "Sales",
+      "Marketing",
+      "Admin"
+    ],
+    "extraBadges": [],
+    "time": "26d",
+    "isPinned": true,
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  },
+  {
+    "type": "highlight",
+    "logo": "images/a_company.jpg",
+    "title": "Senior Marketing Manager Paid Ads 🎈",
+    "company": "Acebet.com",
+    "isNew": false,
+    "locationBadge": "🌏 Worldwide",
+    "salaryBadge": "💰 $50k - $70k",
+    "typeBadge": null,
+    "middleBadges": [
+      "Marketing"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi"
+    ],
+    "time": "7d",
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  },
+  {
+    "type": "standard",
+    "logo": "./images/voxmedia.jpg",
+    "title": "Deputy Editor Future Perfect",
+    "company": "Vox Media, LLC",
+    "isNew": true,
+    "locationBadge": "DC or NYC",
+    "salaryBadge": "💰 Upgrade to Premium to see salary",
+    "typeBadge": null,
+    "middleBadges": [
+      "Training",
+      "Growth",
+      "Lead"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi"
+    ],
+    "time": "12h",
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  },
+  {
+    "type": "standard",
+    "logo": "images/cow_company.jpg",
+    "title": "Senior Marketing Manager Paid Ads",
+    "company": "Relativity Space",
+    "isNew": true,
+    "locationBadge": "Long Beach, California",
+    "salaryBadge": "💰 Upgrade to Premium to see salary",
+    "typeBadge": null,
+    "middleBadges": [
+      "Technical",
+      "Support",
+      "Software"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi"
+    ],
+    "time": "13h",
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  },
+  {
+    "type": "promotion",
+    "img": "images/promotion.jpg",
+    "title": "Unlock Your Remote career potential with Remote OK Premium",
+    "paragraph": "Get exclusive access and be the first to apply to 100,000+ remote jobs from 10,000+ top companies and land your dream remote position!",
+    "rating": "⭐️⭐️⭐️⭐️⭐ 4.8/5 from 10,000+ reviews ️",
+    "button": "Get instances acces"
+  },
+  {
+    "type": "standard",
+    "logo": "images/ecompany.jpg.png",
+    "title": "Lance Bridges Estimate and Quotation Company DBA Be",
+    "company": "ELEMENTAL TERRA",
+    "isNew": true,
+    "locationBadge": "🌏 Worldwide",
+    "salaryBadge": "💰 $50k - $70k",
+    "typeBadge": "⏰ Part time",
+    "middleBadges": [
+      "Manager",
+      "Technical",
+      "Travel"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi"
+    ],
+    "time": "5m",
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  },
+  {
+    "type": "standard",
+    "logo": "images/cow_company.jpg",
+    "title": "Senior IT Systems Engineer Storage and Infrastructu...",
+    "company": "Relativity Space",
+    "isNew": true,
+    "locationBadge": "Long Beach, California",
+    "salaryBadge": "💰 Upgrade to Premium to see salary",
+    "typeBadge": null,
+    "middleBadges": [
+      "Technical",
+      "Support",
+      "Software"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi"
+    ],
+    "time": "1d",
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  },
+  {
+    "type": "standard",
+    "logo": "images/logo-square.png",
+    "title": "Senior Backend Engineer Content",
+    "company": "onX",
+    "isNew": true,
+    "locationBadge": "Bozeman",
+    "salaryBadge": "💰 Upgrade to Premium to see salary",
+    "typeBadge": null,
+    "middleBadges": [
+      "Content",
+      "Senior",
+      "Engineer"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi"
+    ],
+    "time": "1d",
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  },
+  {
+    "type": "standard",
+    "logo": "images/image_001_560.png",
+    "title": "Senior Mobile iOS Engineer",
+    "company": "Yassir",
+    "isNew": true,
+    "locationBadge": "🌏 Probably worldwide",
+    "salaryBadge": "💰 Upgrade to Premium to see salary",
+    "typeBadge": null,
+    "middleBadges": [
+      "iOS",
+      "Design",
+      "Redis"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi"
+    ],
+    "time": "1d",
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  },
+  {
+    "type": "standard",
+    "logo": "images/image_002_6906.png",
+    "title": "Software Engineer UI",
+    "company": "Brave",
+    "isNew": true,
+    "locationBadge": "Anywhere",
+    "salaryBadge": "💰 Upgrade to Premium to see salary",
+    "typeBadge": null,
+    "middleBadges": [
+      "Software",
+      "UI",
+      "Design"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi"
+    ],
+    "time": "2d",
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  },
+  {
+    "type": "standard",
+    "logo": "images/image_003_2966.png",
+    "title": "Executive Assistant",
+    "company": "Wild Alaskan Company",
+    "isNew": false,
+    "locationBadge": "🌏 Probably worldwide",
+    "salaryBadge": "💰 Upgrade to Premium to see salary",
+    "typeBadge": null,
+    "middleBadges": [
+      "Assistant",
+      "Founder",
+      "Executive"
+    ],
+    "extraBadges": [
+      "Web3",
+      "Blockchain",
+      "Defi"
+    ],
+    "time": "2d",
+    "applyLink": "#",
+    "applyLabel": "Apply now"
+  }
+]

@@ -10,19 +10,19 @@
   --text-main: #0f1115;
   --text-muted: #666666;
   --white: #ffffff;
-  --search-focus: rgb(255,71,66,.5);
+  --search-focus: rgb(255, 71, 66, .5);
   --button-hover: #f9f9f9;
   --highlight-bg: #fff38f;
   --gray: #ddd;
   --hover-gray: #f5f5f5;
   --verified-label-bg: #36e67f;
 
-  --font-main: Nunito, system-ui, sans-serif, SF pro, helvetica, Arial;
+  --font-main: system-ui, sans-serif, SF pro, helvetica, Arial;
 
   --default-padding: 8px;
   --border-radius: 12px;
 
-  --shadow-input:
+  --shadow-input: 
     rgb(221, 221, 221) 0px 0px 0px 1px, rgba(0, 0, 0, 0.07) 0px 2px 4px 0px,
     rgba(0, 0, 0, 0.05) 0px 1px 1.5px 0px;
   --shadow-button:
@@ -375,15 +375,20 @@ main {
 }
 
 .categories {
+  width: 100%;
+  max-width: 1140px;
   display: flex;
-  justify-content: start;
+  flex-direction: row;
 }
 
 /* category button */
 
 .category-wrapper {
+  width: 100%;
+  justify-content: flex-start;
+  flex-wrap: wrap;
   position: relative;
-  display: inline-flex;
+  display: flex;
   gap: 10px;
   align-items: center;
 }
@@ -566,6 +571,7 @@ main {
   font-size: 16px;
   color: #444;
 }
+
 
 .salary-slider-container {
   width: 100%;
@@ -904,32 +910,323 @@ main {
   display: flex;
   flex-direction: column;
   align-items: stretch;
+  cursor: pointer;
+  transition: background-color 0.2s;
 }
 
-.job-card.verified.collapsible-card .badge.middle-badge.black-border
-{
-    color: var(--primary-color);
-    position: relative;
-    overflow: visible;
-    cursor: crosshair;
-    font-weight: bold;
-    background-color: var(--white);
-    border-color: var(--primary-color);
-    padding: 4px 10px;
-    align-items: center;
-    justify-content: center;
+
+.job-details-expanded {
+  display: none;
+  width: 100%; 
+  padding: 30px 40px;
+  background-color: var(--white);
+  border-top: 1px solid #eee;
+  text-align: left;
+  border-radius: var(--border-radius);
+  border-top-right-radius: 0;
+  border-top-left-radius: 0;
+}
+
+.job-card.collapsible-card.expanded.verified {
+  padding: 0;
+}
+
+
+.job-card.expanded .job-details-expanded {
+  display: block;
+}
+
+.job-card.expanded .job-card-main {
+  min-height: 130px !important;
+  padding: 0px 18px 0px 18px;
+  border-radius: var(--border-radius);
+  position: relative;
+}
+
+.job-card.expanded .job-card-main::after {
+  content: "";
+  position: absolute;
+  top: 130px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100px;
+  background: linear-gradient(#0e77b5 -10%, transparent 100px);
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  pointer-events: none;
+}
+
+.expanded-job-details {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 28px;
+  margin: 0 auto;
+}
+
+.expanded-list-footer-box {
+  display: flex;
+  width: 80%;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0 auto;
+  border-radius: var(--border-radius);
+  border: 1px solid #dddddd;
+  box-shadow: var(--shadow-button);
+}
+
+.expanded-list-footer-box h3 {
+  font-weight: 800;
+  color: var(--text-main);
+  font-family: system-ui;
+  font-size: 32px;
+} 
+ 
+ .form-url {
+   color: #0f1115;
+   text-decoration: underline;
+   font-weight: 800;
+ }
+ .expanded-list-footer-box a{
+   display: flex;
+   justify-content: center;
+   align-self: center;
+   width: 100%;
+ }
+
+.description-column {
+  flex: 2;
+}
+
+.sidebar-column {
+  flex: 1.2;
+  position: relative;
+}
+
+.hiring-label {
+  font-size: 32px;
+  font-weight: 400;
+  color: var(--text-main);
+  margin-bottom: 5px;
+  margin-top: 0;
+}
+
+.hire {
+  display: inline-flex;
+  color: #0f1115;
+  font-weight: 800;
+  border-bottom: 2px solid var(--white);
+}
+
+.expanded-title {
+  font-family: system-ui;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 25px;
+  line-height: 1.2;
+}
+
+.expanded-paragraphs p {
+  margin-top: 0;
+  margin-bottom: 15px;
+  line-height: 1.7;
+  color: #333;
+}
+
+.expanded-list-section h3 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.expanded-list-section.interview-process h3 {
+  margin: 0;
+}
+
+.expanded-list-section.interview-process {
+  width: 920px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.interview-notice {
+  display: flex;
+  color: var(--text-main);
+  
+}
+
+.expanded-list-section.salary-section h3{
+  font-size: 32px;
+}
+
+.salary-amount {
+  color: var(--text-main);
+}
+
+.expanded-list-section ul {
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+.expanded-list-section li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+  color: #444;
+}
+
+.offer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.offer ul {
+  margin-bottom: 15px;
+}
+
+.sidebar-card {
+  font-family: system-ui;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  background: #0072b1;
+  outline: 4px solid white;
+  border-radius: 16px;
+  text-align: center;
+  top: 120px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  margin-left: 28px;
+  padding: 14px;
+  gap: 10px;
+}
+
+.sidebar-logo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 14px;
+  padding: 14px;
+  background: #fff;
+}
+
+.sidebar-text{
+  font-family: system-ui;
+  font-weight: 800;
+  text-align: center;
+  align-items: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: var(--white);
+}
+
+.sidebar-benefits {
+  font-family: system-ui;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.sidebar-info p{
+  font-family: system-ui;
+  line-height: 1.6;
+text-decoration: 2px solid underline;
+  
+}
+
+.benefit-badge {
+  background: var(--white);
+  border: 1px solid #ddd;
+  padding: 6px 14px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #555;
+  transition: all 0.2s;
+}
+
+.btn-expanded-apply {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 25px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.benefit-badge:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+/* Must beat .sidebar-info p { text-decoration: underline } — same element, higher specificity */
+.sidebar-info p.share-this-job {
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.sidebar-info .qr-text {
+  text-decoration: none;
+}
+
+.qr-code-section {
+  padding-top: 0;
+}
+
+.qr-img {
+  border-bottom: 2px solid var(--white);
+  width: 120px;
+  background-color: var(--white);
+  margin: 0 auto 15px auto;
+  display: block;
+}
+
+.qr-text {
+  font-size: 14px;
+  color: var(--white);
+  font-weight: 400;
+}
+
+.rok {
+  display: flex;
+  font-weight: 400;
+  justify-content: center;
+  width: 100%;
+}
+
+.job-card.verified.collapsible-card .badge.middle-badge.black-border {
+  color: var(--primary-color);
+  position: relative;
+  overflow: visible;
+  cursor: crosshair;
+  font-weight: bold;
+  background-color: var(--white);
+  border-color: var(--primary-color);
+  padding: 4px 10px;
+  align-items: center;
+  justify-content: center;
 }
 
 .job-card.verified .badge.middle-badge.black-border {
-   color: var(--primary-color);
-    position: relative;
-    overflow: visible;
-    cursor: crosshair;
-    font-weight: bold;
-    background-color: var(--white);
-    border-color: var(--primary-color);
-    align-items: center;
-    justify-content: center;
+  color: var(--primary-color);
+  position: relative;
+  overflow: visible;
+  cursor: crosshair;
+  font-weight: bold;
+  background-color: var(--white);
+  border-color: var(--primary-color);
+  align-items: center;
+  justify-content: center;
 }
 
 
@@ -1054,6 +1351,7 @@ label.clickable-area {
 
 /* always show on touch devices */
 @media (hover: none) {
+
   .job-card .job-info .btn-primary,
   .job-card .card-details-label .btn-primary {
     opacity: 1;
@@ -1117,7 +1415,7 @@ label.clickable-area {
   color: var(--text-main);
 }
 
-.verified .job-card-main > .job-badges .badge {
+.verified .job-card-main>.job-badges .badge {
   color: var(--primary-color);
 }
 
@@ -1168,6 +1466,11 @@ label.clickable-area {
   border-color: var(--white)
 }
 
+.job-card.ad .job-info-label img {
+  background-color: #000;
+  border: 2px solid #fff;
+}
+
 #ad .company-logo {
   background-color: #2b3a4a;
   border: 2px solid rgba(255, 255, 255, 0.8);
@@ -1215,11 +1518,11 @@ label.clickable-area {
   display: none;
 }
 
-.collapsible-input:checked ~ .job-card-main .extra-badge {
+.collapsible-input:checked~.job-card-main .extra-badge {
   display: inline-flex !important;
 }
 
-.collapsible-input:checked ~ .collapsible-text {
+.collapsible-input:checked~.collapsible-text {
   display: flex;
   flex-direction: column;
   max-height: none;
@@ -1230,20 +1533,20 @@ label.clickable-area {
   gap: 24px;
 }
 
-.verified .collapsible-input:checked ~ .collapsible-text {
+.verified .collapsible-input:checked~.collapsible-text {
   margin: 20px -10px -10px -10px;
   background: linear-gradient(to bottom, #a3d3f1 1%, #ffffff 100px);
   border-radius: 0 0 var(--border-radius) var(--border-radius);
 }
 
-.collapsible-input:checked ~ .collapsible-text .collapsible-content {
+.collapsible-input:checked~.collapsible-text .collapsible-content {
   display: flex;
   justify-content: center;
   align-items: flex-start;
   gap: 30px;
 }
 
-.collapsible-input:checked ~ .collapsible-text .job-details-text {
+.collapsible-input:checked~.collapsible-text .job-details-text {
   max-width: 570px;
   width: 100%;
   display: flex;
@@ -1251,19 +1554,19 @@ label.clickable-area {
   gap: 8px;
 }
 
-.collapsible-input:checked ~ .collapsible-text .job-details-text h2 {
+.collapsible-input:checked~.collapsible-text .job-details-text h2 {
   max-width: 100%;
   text-wrap: wrap;
   margin-bottom: 10px;
 }
 
-.collapsible-input:checked ~ .collapsible-text .collapsible-paragraph p {
+.collapsible-input:checked~.collapsible-text .collapsible-paragraph p {
   color: var(--text-main);
   margin: 0px 0px 20px 0px;
   padding: 0px;
 }
 
-.collapsible-input:checked ~ .collapsible-text .company-card .company-info {
+.collapsible-input:checked~.collapsible-text .company-card .company-info {
   display: flex;
   flex-direction: column;
   background-color: var(--white);
@@ -1276,22 +1579,18 @@ label.clickable-area {
   border: 1px solid #ddd;
 }
 
-.verified
-  .collapsible-input:checked
-  ~ .collapsible-text
-  .company-card
-  .company-info {
+.verified .collapsible-input:checked~.collapsible-text .company-card .company-info {
   background-color: var(--primary-color);
   color: var(--white);
   border: 5px solid var(--white);
 }
 
-.verified .collapsible-input:checked ~ .collapsible-text .company-info h3,
-.verified .collapsible-input:checked ~ .collapsible-text .company-info a {
+.verified .collapsible-input:checked~.collapsible-text .company-info h3,
+.verified .collapsible-input:checked~.collapsible-text .company-info a {
   color: var(--white);
 }
 
-.verified .collapsible-input:checked ~ .collapsible-text .company-info a.btn {
+.verified .collapsible-input:checked~.collapsible-text .company-info a.btn {
   background-color: var(--white);
   color: var(--primary-color);
   border-radius: 12px;
@@ -1300,7 +1599,7 @@ label.clickable-area {
   margin-top: 20px;
 }
 
-.collapsible-input:checked ~ .collapsible-text .company-card .company-info img {
+.collapsible-input:checked~.collapsible-text .company-card .company-info img {
   border-radius: 50%;
   width: 100px;
   height: 100px;
@@ -1308,17 +1607,12 @@ label.clickable-area {
   margin-bottom: 15px;
 }
 
-.verified
-  .collapsible-input:checked
-  ~ .collapsible-text
-  .company-card
-  .company-info
-  img {
+.verified .collapsible-input:checked~.collapsible-text .company-card .company-info img {
   border: 6px solid var(--white);
   background: #000;
 }
 
-.collapsible-input:checked ~ .collapsible-text .list-details-card {
+.collapsible-input:checked~.collapsible-text .list-details-card {
   display: block;
   width: 844px;
 }
@@ -1430,12 +1724,7 @@ label.clickable-area {
   margin-bottom: 8px;
 }
 
-.collapsible-input:checked
-  ~ .collapsible-text
-  .company-card
-  .company-info
-  .qr-code
-  img {
+.collapsible-input:checked~.collapsible-text .company-card .company-info .qr-code img {
   width: 100px;
   height: 100px;
   object-fit: contain;
@@ -1460,8 +1749,8 @@ label.clickable-area {
   display: flex;
   flex-direction: row;
   width: 100vw;
+  height: 100%;
   margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
   max-width: none;
   justify-content: center;
   align-items: center;
@@ -1486,16 +1775,14 @@ label.clickable-area {
 }
 
 .promotion-text {
-  font-family: var(--font-main);
+  font-family: system-ui;
   width: 100%;
   max-width: 562px;
-  height: auto;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
   text-align: center;
-  gap: 15px;
 }
 
 .promotion-text h1 {
@@ -1625,7 +1912,7 @@ label.clickable-area {
     margin: 16px 0;
   }
 
-  .collapsible-input:checked ~ .collapsible-text .list-details-card {
+  .collapsible-input:checked~.collapsible-text .list-details-card {
     width: 100%;
   }
 
@@ -1800,16 +2087,16 @@ label.clickable-area {
     font-size: 15px;
   }
 
-  .collapsible-input:checked ~ .collapsible-text {
+  .collapsible-input:checked~.collapsible-text {
     padding: 16px;
   }
 
-  .collapsible-input:checked ~ .collapsible-text .collapsible-content {
+  .collapsible-input:checked~.collapsible-text .collapsible-content {
     flex-direction: column;
     align-items: center;
   }
 
-  .collapsible-input:checked ~ .collapsible-text .list-details-card {
+  .collapsible-input:checked~.collapsible-text .list-details-card {
     width: 100%;
   }
 
@@ -1828,7 +2115,7 @@ label.clickable-area {
     font-size: 22px;
   }
 
-  .collapsible-input:checked ~ .collapsible-text .company-card .company-info {
+  .collapsible-input:checked~.collapsible-text .company-card .company-info {
     width: 100%;
   }
 
