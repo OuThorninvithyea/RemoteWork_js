@@ -1,14 +1,19 @@
-import { jobListContainer, renderJobs } from "./job_card_function.js";
+import { renderJobs } from "./render_jobs_func.js";
 
-async function loadJobs(container, renderFn) {
+export const jobListContainer = document.querySelector("#job-listings-container");
+
+async function fetchJsonJobData() {
   const res = await fetch("data/job_data.json");
-  const jobsData = await res.json();
-  renderFn(container, jobsData);
+  //we fetch it from datajson to convert its as array object 
+  //inorder to let renderjob functions read as array jobect
+  return await res.json();
 }
 
-// code douc  fesfe aha hafjaedafkkefnesjfnsenfesjnfesjnfejsnfjesnfjnse fh ach wtf is this bro
-// code noob jm tihs is so buns bro wtf.
-//saybou bro
-// shit code im out bro
-//loading job functions
-loadJobs(jobListContainer, renderJobs);
+// we wait for data to arraive than we call the renderjobs func to render the data
+async function initData() {
+  const jobsCardData = await fetchJsonJobData();
+  renderJobs(jobListContainer, jobsCardData);
+}
+
+// inint the data and calling ther renderJobs func in intniData
+initData();

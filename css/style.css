@@ -380,7 +380,6 @@ main {
   display: flex;
   flex-direction: row;
 }
-
 /* category button */
 
 .category-wrapper {
@@ -1001,7 +1000,7 @@ main {
   flex: 2;
 }
 
-.sidebar-column {
+.sidebar-container {
   flex: 1.2;
   position: relative;
 }
@@ -1019,6 +1018,7 @@ main {
   color: #0f1115;
   font-weight: 800;
   border-bottom: 2px solid var(--white);
+  text-decoration: none !important;
 }
 
 .expanded-title {
@@ -1135,6 +1135,12 @@ main {
   margin-bottom: 30px;
 }
 
+.sidebar-info {
+  display: flex;
+  flex-direction: column;
+
+}
+
 .sidebar-info p{
   font-family: system-ui;
   line-height: 1.6;
@@ -1176,7 +1182,10 @@ text-decoration: 2px solid underline;
 }
 
 .sidebar-info .qr-text {
+  padding-top: 10px;
+  border-top: 1px solid;
   text-decoration: none;
+  margin-bottom: 0;
 }
 
 .qr-code-section {
@@ -1192,6 +1201,7 @@ text-decoration: 2px solid underline;
 }
 
 .qr-text {
+  border-top: 1px soild var(--white);
   font-size: 14px;
   color: var(--white);
   font-weight: 400;
@@ -1762,6 +1772,14 @@ label.clickable-area {
   box-sizing: border-box;
 }
 
+.promotion-title {
+  color: var(--text-main);
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  margin-top: 0;
+}
+
 .promotion-img {
   max-width: 45%;
 }
@@ -1778,6 +1796,7 @@ label.clickable-area {
   font-family: system-ui;
   width: 100%;
   max-width: 562px;
+  gap: 10px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;

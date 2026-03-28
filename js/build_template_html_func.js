@@ -1,11 +1,13 @@
-export const jobListContainer = document.querySelector("#job-listings-container");
 export const newGif = "./images/new2x.gif";
 
+// build html using loop than, we will insert in to html using another functions
 export function buildJobsHtml(jobs) {
   let html = "";
-
+  
   for (let i = 0; i < jobs.length; i++) {
     const job = jobs[i];
+    // the in the job_data in json have keyvlaue name promotions
+      // it will render this also with the detials of it
     if (job.type === "promotion") {
       html += `
       <div class="promotion-container">
@@ -24,21 +26,22 @@ export function buildJobsHtml(jobs) {
       `;
       continue;
     }
-
+    // this is a conditions, that set what should render and what should not base on the conditions on the data json 
     const verified = job.type === "verified" ? "verified" : "";
     const verifiedCollaps = job.type === "verified collapsible-card" ? "verified collapsible-card" : "";
     const ad = job.type === "ad" ? "ad" : "";
     const verifiedClass = job.badgeClass === "title-verified" ? "title-verified" : "";
     const adlable = job.applyLabel === "Sign up today" ? "revert-color-apply-now" : "";
 
-    // Generate detail section if it exists
+    // generate or redner this if its have data in json, this is for the details of each job-card
     let detailHtml = "";
     if (job.detail) {
+        // this is when we build a pragraph for expanded card when use click in job-card
       let paragraphsHtml = "";
       for (let j = 0; j < job.detail.paragraphs.length; j++) {
         paragraphsHtml += `<p>${job.detail.paragraphs[j]}</p>`;
       }
-
+    // this is also build a detilas 
       let responsibilitiesHtml = "";
       for (let j = 0; j < job.detail.responsibilities.length; j++) {
         responsibilitiesHtml += `<li>${job.detail.responsibilities[j]}</li>`;
@@ -55,14 +58,14 @@ export function buildJobsHtml(jobs) {
           interviewHtml += `<li>${job.detail.interviewProcess[j]}</li>`;
         }
       }
-
+      // this is the html that we build for insert into index.html
       detailHtml = `
       <div class="job-details-expanded">
         <div class="expanded-job-details">
           <div class="description-column">
              <p class="hiring-label">${job.detail.hiringLabel}</p>
              <h2 class="expanded-title">${job.detail.roleTitle}</h2>
-
+            
              <div class="expanded-paragraphs">
                ${paragraphsHtml}
              </div>
@@ -75,9 +78,9 @@ export function buildJobsHtml(jobs) {
              </div>
           </div>
 
-          <div class="sidebar-column">
+          <div class="sidebar-container">
              <div class="sidebar-card">
-                <img src="${job.detail.companyLogo}" alt="${job.detail.companyName}" class="sidebar-logo">
+                <img src="${job.logo}" alt="${job.detail.companyName}" class="sidebar-logo">
                 <div class="sidebar-info">
                    <h3 class="sidebar-text">${job.detail.text}</h3>
                    <p class="">${job.detail.applyUrl}</p>
@@ -121,7 +124,7 @@ export function buildJobsHtml(jobs) {
              <div class="expanded-list-footer-box">
                 <h3>${job.detail.applyQuestion}</h3>
                    <a class="form-url" href="${job.detail.applyFormUrl}">${job.detail.applyFormUrl}</a>
-                   <a href="${job.detail.applyFormUrl}" class="btn btn-primary">${job.detail.applyFormLabel}</a>
+                   <a href="#" class="btn btn-primary">${job.detail.applyFormLabel}</a>
              </div>
              ` : ''}
       </div>`;
@@ -182,15 +185,3 @@ export function buildJobsHtml(jobs) {
   }
   return html;
 }
-
-export function renderJobs(jobCard, data) {
-  jobCard.innerHTML = buildJobsHtml(data);
-
-  jobCard.onclick = function (e) {
-    const card = e.target.closest(".job-card.collapsible-card");
-    if (card) card.classList.toggle("expanded");
-  };
-}
-
-
-  
