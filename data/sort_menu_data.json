@@ -1,0 +1,9 @@
+[
+  { "label": "🦴 Sort by", "url": "#", "default": true },
+  { "label": "🆕 Latest jobs", "url": "#" },
+  { "label": "💵 Highest paid", "url": "#" },
+  { "label": "👀 Most viewed", "url": "#" },
+  { "label": "✅ Most applied", "url": "#" },
+  { "label": "🔥 Hottest", "url": "#" },
+  { "label": "🎪 Most benefits", "url": "#" }
+]

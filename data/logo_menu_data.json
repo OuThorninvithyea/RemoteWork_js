@@ -1,0 +1,72 @@
+[
+  {
+    "join": "🧑‍💻 Join Remote OK",
+    "login": "👋 Log in"
+  },
+  { "type": "divider" },
+  {
+    "type": "section",
+    "title": "GENERAL",
+    "items": [
+      { "label": "🏠 Frontpage", "url": "#" },
+      { "label": "🏝️ Remote jobs", "url": "#" },
+      { "label": "🌗 Dark mode", "url": "#" },
+      { "label": "🧑‍💻 Hire remote workers", "url": "#" },
+      { "label": "📮 Post a job", "url": "#" },
+      { "label": "⭐️ Go premium", "url": "#" }
+    ]
+  },
+  { "type": "divider" },
+  {
+    "type": "section",
+    "title": "TOP JOBS",
+    "items": [
+      { "label": "🤖 AI Jobs", "url": "#" },
+      { "label": "⏰ Async jobs", "url": "#" },
+      { "label": "🌎 Distributed team", "url": "#" },
+      { "label": "🎧 Support jobs", "url": "#" },
+      { "label": "🤓 Engineer jobs", "url": "#" },
+      { "label": "🤓 Software jobs", "url": "#" },
+      { "label": "👴 Senior jobs", "url": "#" },
+      { "label": "🛠️ Technical jobs", "url": "#" },
+      { "label": "💼 Management jobs", "url": "#" },
+      { "label": "🚀 Growth jobs", "url": "#" },
+      { "label": "🧑‍💼 Lead jobs", "url": "#" }
+    ]
+  },
+  { "type": "divider" },
+  {
+    "type": "section",
+    "title": "COMPANIES",
+    "items": [
+      { "label": "📮 Post a remote job", "url": "#" },
+      { "label": "📦 Buy a job bundle", "url": "#" },
+      { "label": "🏷️ Ask for a discount", "url": "#" },
+      { "label": "🛡 Health insurance for teams", "url": "#" },
+      { "label": "🛡 Health insurance for noma...", "url": "#" }
+    ]
+  },
+  { "type": "divider" },
+  {
+    "type": "section",
+    "title": "FEEDS",
+    "items": [
+      { "label": "🛠 Remote Jobs API", "url": "#" },
+      { "label": "🪄 RSS feed", "url": "#" },
+      { "label": "🪚 JSON feed", "url": "#" },
+      { "label": "🟧 Hacker News mode", "url": "#" },
+      { "label": "❌ Safe for work mode", "url": "#" }
+    ]
+  },
+  { "type": "divider" },
+  {
+    "type": "section",
+    "title": "HELP",
+    "items": [
+      { "label": "💡 Ideas + bugs", "url": "#" },
+      { "label": "🚀 Changelog", "url": "#" },
+      { "label": "🛍️ Merch", "url": "#" },
+      { "label": "🛟 FAQ & Help", "url": "#" }
+    ]
+  }
+]

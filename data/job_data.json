@@ -115,6 +115,7 @@
   },
   {
     "type": "highlight",
+    "cardClass": "highlight-bg",
     "logo": "images/a_company.jpg",
     "title": "Senior Marketing Manager Paid Ads 🎈",
     "company": "Acebet.com",

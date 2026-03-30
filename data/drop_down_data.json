@@ -1,0 +1,161 @@
+{
+  "logoMenu": [
+    {
+      "join": "🧑‍💻 Join Remote OK",
+      "login": "👋 Log in"
+    },
+    { "type": "divider" },
+    {
+      "type": "section",
+      "title": "GENERAL",
+      "items": [
+        { "label": "🏠 Frontpage", "url": "#" },
+        { "label": "🏝️ Remote jobs", "url": "#" },
+        { "label": "🌗 Dark mode", "url": "#" },
+        { "label": "🧑‍💻 Hire remote workers", "url": "#" },
+        { "label": "📮 Post a job", "url": "#" },
+        { "label": "⭐️ Go premium", "url": "#" }
+      ]
+    },
+    { "type": "divider" },
+    {
+      "type": "section",
+      "title": "TOP JOBS",
+      "items": [
+        { "label": "🤖 AI Jobs", "url": "#" },
+        { "label": "⏰ Async jobs", "url": "#" },
+        { "label": "🌎 Distributed team", "url": "#" },
+        { "label": "🎧 Support jobs", "url": "#" },
+        { "label": "🤓 Engineer jobs", "url": "#" },
+        { "label": "🤓 Software jobs", "url": "#" },
+        { "label": "👴 Senior jobs", "url": "#" },
+        { "label": "🛠️ Technical jobs", "url": "#" },
+        { "label": "💼 Management jobs", "url": "#" },
+        { "label": "🚀 Growth jobs", "url": "#" },
+        { "label": "🧑‍💼 Lead jobs", "url": "#" }
+      ]
+    },
+    { "type": "divider" },
+    {
+      "type": "section",
+      "title": "COMPANIES",
+      "items": [
+        { "label": "📮 Post a remote job", "url": "#" },
+        { "label": "📦 Buy a job bundle", "url": "#" },
+        { "label": "🏷️ Ask for a discount", "url": "#" },
+        { "label": "🛡 Health insurance for teams", "url": "#" },
+        { "label": "🛡 Health insurance for noma...", "url": "#" }
+      ]
+    },
+    { "type": "divider" },
+    {
+      "type": "section",
+      "title": "FEEDS",
+      "items": [
+        { "label": "🛠 Remote Jobs API", "url": "#" },
+        { "label": "🪄 RSS feed", "url": "#" },
+        { "label": "🪚 JSON feed", "url": "#" },
+        { "label": "🟧 Hacker News mode", "url": "#" },
+        { "label": "❌ Safe for work mode", "url": "#" }
+      ]
+    },
+    { "type": "divider" },
+    {
+      "type": "section",
+      "title": "HELP",
+      "items": [
+        { "label": "💡 Ideas + bugs", "url": "#" },
+        { "label": "🚀 Changelog", "url": "#" },
+        { "label": "🛍️ Merch", "url": "#" },
+        { "label": "🛟 FAQ & Help", "url": "#" }
+      ]
+    }
+  ],
+  "searchMenu": [
+    { "label": "🎧 Support", "url": "#" },
+    { "label": "🤓 Engineer", "url": "#" },
+    { "label": "🤓 Software", "url": "#" },
+    { "label": "👵 Senior", "url": "#" },
+    { "label": "🛠 Technical", "url": "#" },
+    { "label": "💼 Management", "url": "#" },
+    { "label": "🚀 Growth", "url": "#" },
+    { "label": "👩‍✈️ Lead", "url": "#" },
+    { "label": "🤓 Engineering", "url": "#" },
+    { "label": "🎨 Design", "url": "#" },
+    { "label": "💼 Manager", "url": "#" },
+    { "label": "💼 Sales", "url": "#" },
+    { "label": "💰 Financial", "url": "#" },
+    { "label": "🚥 Marketing", "url": "#" }
+  ],
+  "locationMenu": [
+    {
+      "type": "section",
+      "title": "REGIONS",
+      "items": [
+        { "label": "🌍 Worldwide", "url": "#" },
+        { "label": "⛰️ North America", "url": "#" },
+        { "label": "💃 Latin America", "url": "#" },
+        { "label": "🇪🇺 Europe", "url": "#" },
+        { "label": "🦁 Africa", "url": "#" },
+        { "label": "🕌 Middle East", "url": "#" },
+        { "label": "⛩️ Asia", "url": "#" },
+        { "label": "🌊 Oceania", "url": "#" }
+      ]
+    },
+    { "type": "divider" },
+    {
+      "type": "section",
+      "title": "COUNTRIES",
+      "items": [
+        { "label": "🇺🇸 United States", "url": "#" },
+        { "label": "🇨🇦 Canada", "url": "#" },
+        { "label": "🇬🇧 United Kingdom", "url": "#" },
+        { "label": "🇦🇺 Australia", "url": "#" },
+        { "label": "🇳🇿 New Zealand", "url": "#" }
+      ]
+    }
+  ],
+  "salaryMenu": {
+    "min": 0,
+    "max": 300,
+    "step": 1,
+    "value": 0,
+    "currencyPrefix": "$",
+    "currencySuffix": "k/year"
+  },
+  "benefitsMenu": [
+    { "label": "💰 401(k)", "url": "#" },
+    { "label": "🌍 Distributed team", "url": "#" },
+    { "label": "⏰ Async", "url": "#" },
+    { "label": "🤓 Vision insurance", "url": "#" },
+    { "label": "🦷 Dental insurance", "url": "#" },
+    { "label": "🚑 Medical insurance", "url": "#" },
+    { "label": "🏖️ Unlimited vacation", "url": "#" },
+    { "label": "🏖️ Paid time off", "url": "#" },
+    { "label": "📅 4 day workweek", "url": "#" },
+    { "label": "💰 401k matching", "url": "#" },
+    { "label": "⛰️ Company retreats", "url": "#" },
+    { "label": "🏢 Coworking budget", "url": "#" },
+    { "label": "📚 Learning budget", "url": "#" },
+    { "label": "💪 Free gym membership", "url": "#" }
+  ],
+  "sortMenu": [
+    { "label": "🦴 Sort by", "url": "#", "default": true },
+    { "label": "🆕 Latest jobs", "url": "#" },
+    { "label": "💵 Highest paid", "url": "#" },
+    { "label": "👀 Most viewed", "url": "#" },
+    { "label": "✅ Most applied", "url": "#" },
+    { "label": "🔥 Hottest", "url": "#" },
+    { "label": "🎪 Most benefits", "url": "#" }
+  ],
+  "categories": [
+    { "label": "🎧 Support" },
+    { "label": "🤓 Engineer" },
+    { "label": "🤓 Software" },
+    { "label": "👵 Senior" },
+    { "label": "🛠 Technical" },
+    { "label": "💼 Management" },
+    { "label": "🚀 Growth" },
+    { "label": "👩‍✈️ Lead" }
+  ]
+}
