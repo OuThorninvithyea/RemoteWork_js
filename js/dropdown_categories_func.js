@@ -3,7 +3,7 @@ export function buildCategories(categoriesData) {
     for (let i = 0; i < categoriesData.length; i++) {
         html += `
         <button class="category-button">
-          <span class="hover-on-filter">Suggested filter, tap to add</span> ${categoriesData[i].label}
+          <span class="hover-on-filter">Suggested filter, tap to add</span> ${categoriesData[i].data}
         </button>`;
     }
     return html;

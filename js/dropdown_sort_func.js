@@ -4,7 +4,7 @@ export function buildSortMenu(sortData) {
         const item = sortData[i];
         html += `
         <a href="${item.url}"${item.default ? ' class="active"' : ''}>
-          <span class="check-icon">✓</span> ${item.label}
+          <span class="check-icon">✓</span> ${item.categoryItem}
         </a>`;
     }
     html += `</div>`;

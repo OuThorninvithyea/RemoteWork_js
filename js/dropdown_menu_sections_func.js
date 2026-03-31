@@ -10,10 +10,12 @@ export function buildMenuSections(sections) {
               <h4>${section.title}</h4>
               <div class="menu-grid">`;
             for (let j = 0; j < section.items.length; j++) {
-                html += `<a href="${section.items[j].url}">${section.items[j].label}</a>`;
+                html += `<a href="${section.items[j].url}">${section.items[j].categoryItem}</a>`;
             }
             html += `</div></div>`;
         }
     }
     return html;
 }
+
+
