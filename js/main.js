@@ -30,6 +30,7 @@ const benefitsDatalocationPath = "./data/dropdown_benefits_data.json";
 const sortDatalocationPath = "./data/dropdown_sort_data.json";
 const categoriesDatalocationPath = "./data/dropdown_categories_data.json";
 
+//helll world
 // Card type filters
 const showAll = [];
 const hideAds = ["ad"];
